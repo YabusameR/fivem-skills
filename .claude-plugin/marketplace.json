@@ -27,6 +27,11 @@
       "name": "fivem-rage-export-and-gen-target",
       "source": "./plugins/fivem-rage-export-and-gen-target",
       "description": "FiveM向けのアセットをSollumzから書き出し、CodeWalkerで変換・配置し、リソースにまとめるときの手順と、世代や古いファイルの取り違えを防ぐ検査"
+    },
+    {
+      "name": "fivem-mlo-qa-and-debug",
+      "source": "./plugins/fivem-mlo-qa-and-debug",
+      "description": "FiveM向けMLOをテストサーバーで動作確認し、不具合の原因を切り分けるときの手順と、テスト用リソース・動いた時点の保存ツール"
     }
   ]
 }

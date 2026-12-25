@@ -1,0 +1,8 @@
+{
+  "name": "fivem-mlo-qa-and-debug",
+  "version": "1.0.0",
+  "description": "FiveM向けMLOをテストサーバーで動作確認し、不具合の原因を切り分けるときの手順と、テスト用リソース・動いた時点の保存ツール",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}
