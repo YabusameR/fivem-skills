@@ -1,0 +1,8 @@
+{
+  "name": "fivem-sollumz-material-and-shader",
+  "version": "1.0.0",
+  "description": "BlenderのメッシュをSollumzのDrawableにするときの、GTA Vシェーダー・UV・頂点カラー・テクスチャの設定ルールと書き出し前の検査",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}

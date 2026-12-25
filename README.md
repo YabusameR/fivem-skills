@@ -7,6 +7,7 @@
 | スキル | できること |
 |---|---|
 | [fivem-mlo-modeling-and-scale](plugins/fivem-mlo-modeling-and-scale/README.md) | MLO（内装マップ）をBlenderで作るときの、寸法・座標・コレクション設計のルールと書き出し前の検査 |
+| [fivem-sollumz-material-and-shader](plugins/fivem-sollumz-material-and-shader/README.md) | メッシュをDrawableにするときの、シェーダー・UV・頂点カラー・テクスチャの設定ルールと書き出し前の検査 |
 
 ## 入れ方
 
@@ -22,6 +23,7 @@
 
 ```
 /plugin install fivem-mlo-modeling-and-scale@ryoma-fivem-skills
+/plugin install fivem-sollumz-material-and-shader@ryoma-fivem-skills
 ```
 
 ### .skill ファイルを使う

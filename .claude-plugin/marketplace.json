@@ -12,6 +12,11 @@
       "name": "fivem-mlo-modeling-and-scale",
       "source": "./plugins/fivem-mlo-modeling-and-scale",
       "description": "FiveM向けMLO（内装マップ）をBlenderとSollumzで作るときの、寸法・座標・コレクション設計のルールと書き出し前の検査"
+    },
+    {
+      "name": "fivem-sollumz-material-and-shader",
+      "source": "./plugins/fivem-sollumz-material-and-shader",
+      "description": "BlenderのメッシュをSollumzのDrawableにするときの、GTA Vシェーダー・UV・頂点カラー・テクスチャの設定ルールと書き出し前の検査"
     }
   ]
 }
