@@ -1,0 +1,39 @@
+name: スキルの検査とリリース
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: 検査して .skill を作る
+        run: python3 scripts/build_skill.py
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: check
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - name: タグとバージョンを照合して .skill を作る
+        run: python3 scripts/build_skill.py "$GITHUB_REF_NAME"
+      - name: リリースに置く
+        env:
+          GH_TOKEN: ${{ github.token }}
+        # GitHubの画面から先にリリースを作った場合は、本文を残して .skill だけ添付する
+        run: |
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" dist/*.skill --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" dist/*.skill --title "$GITHUB_REF_NAME" --generate-notes --verify-tag
+          fi

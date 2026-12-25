@@ -1,0 +1,8 @@
+{
+  "name": "fivem-mlo-modeling-and-scale",
+  "version": "1.0.0",
+  "description": "FiveM向けMLO（内装マップ）をBlenderとSollumzで作るときの、寸法・座標・コレクション設計のルールと書き出し前の検査",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}
