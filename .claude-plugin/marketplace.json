@@ -22,6 +22,11 @@
       "name": "fivem-mlo-collision-and-portals",
       "source": "./plugins/fivem-mlo-collision-and-portals",
       "description": "FiveM向けMLOのコリジョン・Room・Portal・アーキタイプを、SollumzとCodeWalkerで設計・修正するときのルールと書き出し前の検査"
+    },
+    {
+      "name": "fivem-rage-export-and-gen-target",
+      "source": "./plugins/fivem-rage-export-and-gen-target",
+      "description": "FiveM向けのアセットをSollumzから書き出し、CodeWalkerで変換・配置し、リソースにまとめるときの手順と、世代や古いファイルの取り違えを防ぐ検査"
     }
   ]
 }

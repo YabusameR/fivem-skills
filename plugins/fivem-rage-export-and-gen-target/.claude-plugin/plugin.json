@@ -1,0 +1,8 @@
+{
+  "name": "fivem-rage-export-and-gen-target",
+  "version": "1.0.0",
+  "description": "FiveM向けのアセットをSollumzから書き出し、CodeWalkerで変換・配置し、リソースにまとめるときの手順と、世代や古いファイルの取り違えを防ぐ検査",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}

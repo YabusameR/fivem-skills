@@ -9,6 +9,7 @@
 | [fivem-mlo-modeling-and-scale](plugins/fivem-mlo-modeling-and-scale/README.md) | MLO（内装マップ）をBlenderで作るときの、寸法・座標・コレクション設計のルールと書き出し前の検査 |
 | [fivem-sollumz-material-and-shader](plugins/fivem-sollumz-material-and-shader/README.md) | メッシュをDrawableにするときの、シェーダー・UV・頂点カラー・テクスチャの設定ルールと書き出し前の検査 |
 | [fivem-mlo-collision-and-portals](plugins/fivem-mlo-collision-and-portals/README.md) | MLOの当たり判定・部屋・Portalを設計・修正するときのルールと書き出し前の検査 |
+| [fivem-rage-export-and-gen-target](plugins/fivem-rage-export-and-gen-target/README.md) | 書き出しからリソース化までの手順と、Gen8 / Gen9や古いファイルの取り違えを防ぐ検査 |
 
 ## 入れ方
 
@@ -26,6 +27,7 @@
 /plugin install fivem-mlo-modeling-and-scale@ryoma-fivem-skills
 /plugin install fivem-sollumz-material-and-shader@ryoma-fivem-skills
 /plugin install fivem-mlo-collision-and-portals@ryoma-fivem-skills
+/plugin install fivem-rage-export-and-gen-target@ryoma-fivem-skills
 ```
 
 ### .skill ファイルを使う
