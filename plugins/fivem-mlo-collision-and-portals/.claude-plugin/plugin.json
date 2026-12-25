@@ -1,0 +1,8 @@
+{
+  "name": "fivem-mlo-collision-and-portals",
+  "version": "1.0.0",
+  "description": "FiveM向けMLOのコリジョン・Room・Portal・アーキタイプを、SollumzとCodeWalkerで設計・修正するときのルールと書き出し前の検査",
+  "author": {
+    "name": "YabusameRyoma"
+  }
+}

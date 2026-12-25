@@ -17,6 +17,11 @@
       "name": "fivem-sollumz-material-and-shader",
       "source": "./plugins/fivem-sollumz-material-and-shader",
       "description": "BlenderのメッシュをSollumzのDrawableにするときの、GTA Vシェーダー・UV・頂点カラー・テクスチャの設定ルールと書き出し前の検査"
+    },
+    {
+      "name": "fivem-mlo-collision-and-portals",
+      "source": "./plugins/fivem-mlo-collision-and-portals",
+      "description": "FiveM向けMLOのコリジョン・Room・Portal・アーキタイプを、SollumzとCodeWalkerで設計・修正するときのルールと書き出し前の検査"
     }
   ]
 }
