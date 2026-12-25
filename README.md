@@ -38,6 +38,24 @@
 
 中身はzipです。展開してできるフォルダを `~/.claude/skills/` に置けば、Claude Codeでも使えます。
 
+### Google Antigravity
+
+`SKILL.md` の形式が同じなので、フォルダを置くだけで読み込めます。Antigravityでの動作は、まだ確認していません。
+
+1. [最新のリリース](https://github.com/YabusameR/fivem-skills/releases/latest)から `.skill` をダウンロードし、拡張子を `.zip` に変えて展開する
+2. 出てきたフォルダを、次のどちらかに置く
+
+| 使う範囲 | 置き場所 |
+|---|---|
+| 1つのプロジェクト | `<プロジェクト>/.agents/skills/` |
+| 全部のプロジェクト | `~/.gemini/config/skills/` |
+
+`.agents/skills/fivem-mlo-modeling-and-scale/SKILL.md` のように、フォルダのすぐ下に `SKILL.md` がある形にします。置き場所は版によって違うことがあるので、読み込まれないときは[公式の説明](https://antigravity.google/docs/skills)を見てください。
+
+リリースを使わずに、このリポジトリの `plugins/<スキル名>/skills/<スキル名>` フォルダをコピーしてもかまいません。
+
+Blenderの中で動かす検査には、AntigravityにもBlenderのMCP接続が必要です。スキルの本文にある `execute_blender_code` は、つなぐMCPによって名前が違うことがあります。
+
 ## スキルの足し方
 
 1. `plugins/<スキル名>/.claude-plugin/plugin.json` と `plugins/<スキル名>/skills/<スキル名>/SKILL.md` を作る
