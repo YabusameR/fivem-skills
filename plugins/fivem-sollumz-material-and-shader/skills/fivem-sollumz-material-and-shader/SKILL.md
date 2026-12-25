@@ -34,7 +34,7 @@ description: FiveM / GTA V向けに、BlenderのメッシュをSollumzのDrawabl
 | 光って見える看板・照明 | `emissive` 系 |
 
 - 半透明は描画の順番で前後が乱れやすい。二択で済む物は `cutout` にする。
-- `BumpSampler` の画像は Color Space を `Non-Color` にする。
+- `BumpSampler` の画像は、Color Spaceが `Non-Color` になっているか見る。今のSollumzは自動で切り替えるが、古い版では手で直す。
 - 使わないのに `normal_spec` を選んで画像を空にしない。画像がないなら `default` に下げる。
 
 ## 2. UVマップと頂点カラー
